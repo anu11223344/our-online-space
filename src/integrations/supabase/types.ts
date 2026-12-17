@@ -27,6 +27,7 @@ export type Database = {
           session_preference: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           consent_given: boolean
           contact: string
