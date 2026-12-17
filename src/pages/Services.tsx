@@ -78,7 +78,7 @@ const Services = () => {
     <>
       <SEO
         title="Therapy Services | Individual, Couple, Family & Group Therapy | Inner Horizon"
-        description="Individual, couple and family therapy, DBT and support groups, workshops, and clinical supervision. In-person in Greater Kailash-II, New Delhi and online."
+        description="Individual, couple and family therapy, DBT and support groups, workshops, and clinical supervision. Based in Gurugram, with online-only sessions."
         canonical="https://www.innerhorizon.in/services"
       />
       <main className="min-h-screen bg-background">
@@ -87,7 +87,7 @@ const Services = () => {
         <div className="text-center mb-16">
           <h1 className="page-title mb-6">Services</h1>
           <p className="measure mx-auto text-lg text-foreground/80">
-            Therapy and consultation for individuals, couples, families, and groups, offered online and in person.
+            Therapy and consultation for individuals, couples, families, and groups, offered online only.
           </p>
         </div>
 
@@ -134,8 +134,7 @@ const Services = () => {
                 <div>
                   <h3 className="mb-3 text-lg text-heading">Location</h3>
                   <p className="mb-4 text-foreground/75">
-                    Sessions are offered both in-person in South Delhi (Greater Kailash-II) 
-                    and online for your convenience.
+                    The practice is based in Gurugram. All sessions are conducted online only.
                   </p>
                 </div>
                 <div>

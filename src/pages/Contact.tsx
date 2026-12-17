@@ -39,7 +39,7 @@ type FormFields = {
   website: string;
 };
 
-const initialFields: FormFields = { name: "", contact: "", preferredContactMethod: "", serviceInterest: "", sessionPreference: "", message: "", consentGiven: false, website: "" };
+const initialFields: FormFields = { name: "", contact: "", preferredContactMethod: "", serviceInterest: "", sessionPreference: "online", message: "", consentGiven: false, website: "" };
 
 const Contact = () => {
   const startedAt = useMemo(() => Date.now(), []);
@@ -82,7 +82,7 @@ const Contact = () => {
     <>
       <SEO
         title="Contact & Booking | Inner Horizon"
-        description="Book a consultation with Dr. Rajat K. Thukral. In-person sessions in Greater Kailash-II, New Delhi and online sessions across India."
+        description="Book a consultation with Dr. Rajat K. Thukral. Based in Gurugram, with online-only sessions across India."
         canonical="https://www.innerhorizon.in/contact"
       />
       <main className="min-h-screen bg-background">
@@ -92,6 +92,7 @@ const Contact = () => {
             <p className="mb-3 text-sm font-semibold uppercase text-heading">Contact</p>
             <h1 className="page-title mb-6">Book a consultation</h1>
             <p className="measure text-lg text-foreground/80">After you reach out, Dr. Rajat K. Thukral will contact you to arrange a first conversation about fit and availability. There is no obligation to continue.</p>
+            <p className="mt-4 text-lg text-foreground/80">The practice is based in Gurugram. All sessions are conducted online only.</p>
 
             <div className="mt-10 space-y-4 border-t border-border pt-8">
               <a className="focus-ring flex items-center gap-3 font-medium text-primary hover:text-deep-forest" href="tel:+919205500670"><Phone className="h-5 w-5" aria-hidden="true"/>+91 92055 00670</a>
@@ -110,7 +111,7 @@ const Contact = () => {
 
             <div className="grid gap-6 sm:grid-cols-2">
               <div className="space-y-2"><Label>Preferred contact method</Label><Select value={fields.preferredContactMethod} onValueChange={(value: "email" | "phone") => update("preferredContactMethod", value)}><SelectTrigger aria-label="Preferred contact method" aria-invalid={Boolean(errors.preferredContactMethod)}><SelectValue placeholder="Select method"/></SelectTrigger><SelectContent><SelectItem value="email">Email</SelectItem><SelectItem value="phone">Phone</SelectItem></SelectContent></Select>{errorFor("preferredContactMethod")}</div>
-              <div className="space-y-2"><Label>Online or in person</Label><Select value={fields.sessionPreference} onValueChange={(value: "online" | "in-person" | "either") => update("sessionPreference", value)}><SelectTrigger aria-label="Session preference" aria-invalid={Boolean(errors.sessionPreference)}><SelectValue placeholder="Select preference"/></SelectTrigger><SelectContent><SelectItem value="online">Online</SelectItem><SelectItem value="in-person">In person</SelectItem><SelectItem value="either">Either</SelectItem></SelectContent></Select>{errorFor("sessionPreference")}</div>
+              <div className="space-y-2"><Label htmlFor="sessionPreference">Session format</Label><Input id="sessionPreference" value="Online only" readOnly/>{errorFor("sessionPreference")}</div>
             </div>
 
             <div className="space-y-2"><Label>Service of interest</Label><Select value={fields.serviceInterest} onValueChange={(value: FormFields["serviceInterest"]) => update("serviceInterest", value)}><SelectTrigger aria-label="Service of interest" aria-invalid={Boolean(errors.serviceInterest)}><SelectValue placeholder="Select a service"/></SelectTrigger><SelectContent><SelectItem value="individual">Individual therapy</SelectItem><SelectItem value="couple-family">Couple and family therapy</SelectItem><SelectItem value="group">Group therapy</SelectItem><SelectItem value="psychological-astrology">Jungian psychological–astrology consultation</SelectItem><SelectItem value="workshops-training">Workshops and training</SelectItem><SelectItem value="training-supervision">Training and supervision</SelectItem><SelectItem value="not-sure">Not sure</SelectItem></SelectContent></Select>{errorFor("serviceInterest")}</div>

@@ -10,7 +10,7 @@ const Index = () => {
     <>
       <SEO
         title="Inner Horizon | Trauma-Informed Psychotherapy with Dr. Rajat K. Thukral"
-        description="Trauma-informed, holistic psychotherapy for individuals, couples and families with Dr. Rajat K. Thukral. In-person in South Delhi and online."
+        description="Trauma-informed, holistic psychotherapy for individuals, couples and families with Dr. Rajat K. Thukral. Based in Gurugram, with online-only sessions."
         canonical="https://www.innerhorizon.in/"
       />
       <div className="min-h-screen">
@@ -68,7 +68,7 @@ const Index = () => {
           <div className="mb-10 max-w-2xl"><p className="mb-3 text-sm font-semibold uppercase text-heading">Practical information</p><h2 className="section-title">What you can expect</h2></div>
           <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-5">
             {[
-              { icon: Clock3, text: "Sessions run 50 minutes, available online and in person." },
+              { icon: Clock3, text: "Sessions run 50 minutes and are online only." },
               { icon: MessageCircle, text: "The first conversation is about fit, with no obligation to continue." },
               { icon: IndianRupee, text: "Fees are shared directly on enquiry." },
               { icon: CalendarClock, text: "Cancellations need 24 hours' notice or the session is charged in full." },

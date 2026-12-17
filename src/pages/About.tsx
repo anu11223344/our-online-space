@@ -6,8 +6,8 @@ const About = () => {
   return (
     <>
       <SEO
-        title="About Dr. Rajat K. Thukral | RCI-Registered Clinical Psychologist, New Delhi"
-        description="Psy.D. clinical psychologist with 20+ years of experience in India and the U.S. Trauma-informed, integrative therapy in South Delhi and online."
+        title="About Dr. Rajat K. Thukral | RCI-Registered Clinical Psychologist, Gurugram"
+        description="Psy.D. clinical psychologist with 20+ years of experience in India and the U.S. Trauma-informed, integrative therapy based in Gurugram, with online-only sessions."
         canonical="https://www.innerhorizon.in/about"
       />
       <main className="min-h-screen bg-background">

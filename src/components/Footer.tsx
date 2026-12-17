@@ -47,7 +47,7 @@ const Footer = () => {
             <div className="space-y-3">
               <div className="flex items-center space-x-2 text-sm text-sage-foreground">
                 <MapPin className="h-4 w-4" />
-                <span>Greater Kailash-II, New Delhi</span>
+                <span>Gurugram · Online-only sessions</span>
               </div>
               <div className="flex items-center space-x-2 text-sm text-sage-foreground">
                 <Phone className="h-4 w-4" />

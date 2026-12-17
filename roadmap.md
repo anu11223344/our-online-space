@@ -34,3 +34,6 @@
 
 # Two-sided print card
 - [x] Deliver a print-ready two-sided card: contact details on the front, QR on the back; both sides checked visually and the QR read back from the finished card.
+# Practice location and session format
+- [x] Update location to Gurugram and online-only session information across pages and search metadata.
+- [x] Verify contact form submits online format without changing enquiry notifications (mocked delivery; no real email sent).
